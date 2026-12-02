@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover career opportunities with CareerConnect.">
+<title>CareerConnect | Find Your Next Opportunity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header"><nav class="nav wrap">
+<a class="brand" href="#home"><b>C</b> Career<span>Connect</span></a>
+<button class="menu" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+<div class="navlinks" id="navLinks"><a href="#home">Home</a><a href="#jobs">Find Jobs</a><a href="#companies">Companies</a><a href="#how">How it works</a></div>
+<a class="navcta" href="#jobs">Explore jobs ↗</a>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">✦ &nbsp; YOUR NEXT CHAPTER STARTS HERE</div><h1>Find work that<br><em>moves you forward.</em></h1>
+<p class="intro">Discover meaningful opportunities, connect with great companies, and take the next step in your career.</p>
+<form class="hero-search" id="heroSearch"><input id="heroKeyword" type="search" placeholder="⌕  Job title or keyword" aria-label="Job title or keyword"><input id="heroLocation" type="search" placeholder="⌖  City or location" aria-label="City or location"><button class="primary">Search jobs →</button></form>
+<p class="popular">Popular: <button data-quick="Frontend">Frontend</button><button data-quick="Java">Java</button><button data-quick="Designer">Designer</button></p></div>
+<div class="hero-visual"><div class="orbit"></div><div class="profile-card"><div class="cardtop"><b>✦</b><small>HIRING NOW</small></div><div class="avatar">✧</div><div class="skeleton"></div><div class="skeleton short"></div><div class="pills"><i></i><i></i><i></i></div><div class="cardfoot">New opportunities <strong>+24%</strong></div></div><div class="float-note note1">✓ &nbsp; <span><b>Great match!</b><small>Your skills are in demand</small></span></div><div class="float-note note2">↗ &nbsp; <span><b>1,200+</b><small>Open opportunities</small></span></div></div>
+</div><div class="wrap stats"><div><b>1,200+</b><small>Active opportunities</small></div><div><b>350+</b><small>Partner companies</small></div><div><b>25+</b><small>Career categories</small></div><div><b>Free</b><small>For job seekers</small></div></div></section>
+<section class="section wrap" id="jobs"><div class="section-head"><div><div class="eyebrow">OPPORTUNITIES FOR YOU</div><h2>Explore open positions</h2><p>Find a role where your talent can make a difference.</p></div><span id="resultCount" class="count"></span></div>
+<div class="filters"><input id="keywordFilter" type="search" placeholder="Search job title, skill or company" aria-label="Search jobs">
+<select id="locationFilter" aria-label="Location"><option value="">All locations</option><option>Pune</option><option>Mumbai</option><option>Bengaluru</option><option>Hyderabad</option><option>Remote</option></select>
+<select id="typeFilter" aria-label="Job type"><option value="">All job types</option><option>Full-time</option><option>Internship</option><option>Part-time</option><option>Contract</option></select>
+<select id="categoryFilter" aria-label="Category"><option value="">All categories</option><option>Engineering</option><option>Design</option><option>Marketing</option><option>Business</option><option>Data</option></select><button id="clearFilters" class="clear">Clear filters</button></div>
+<div class="jobs-layout"><aside class="tip"><h3>Career tip ✦</h3><p>Tailor your resume to the role and highlight projects that demonstrate your skills.</p><a href="#how">Read application tips ↗</a><hr><h3>Stay prepared</h3><p>Keep your contact details and latest resume ready before applying.</p></aside><div id="jobList" class="job-list" aria-live="polite"></div></div></section>
+<section class="section companies" id="companies"><div class="wrap"><div class="section-head"><div><div class="eyebrow">MEET THE EMPLOYERS</div><h2>Companies to watch</h2><p>Explore teams building products and shaping the future.</p></div></div><div id="companyGrid" class="company-grid"></div></div></section>
+<section class="section wrap" id="how"><div class="section-head centered"><div><div class="eyebrow">YOUR CAREER, MADE SIMPLE</div><h2>Three steps to your next role</h2><p>A clear path from searching to applying.</p></div></div><div class="steps"><article><b>01</b><div>⌕</div><h3>Discover roles</h3><p>Browse opportunities and use filters to find positions that fit your interests.</p></article><article><b>02</b><div>◎</div><h3>Know the company</h3><p>Explore company profiles and understand the teams behind each opportunity.</p></article><article><b>03</b><div>↗</div><h3>Apply with confidence</h3><p>Share your details and a resume link through the application form.</p></article></div></section>
+<section class="cta"><div class="wrap cta-inner"><div><div class="eyebrow">READY FOR WHAT'S NEXT?</div><h2>Your next opportunity is out there.</h2><p>Take a look at the roles waiting for you.</p></div><a class="lightbtn" href="#jobs">Browse opportunities ↗</a></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-top"><a class="brand inverse" href="#home"><b>C</b> Career<span>Connect</span></a><p>A student-built job portal frontend demonstration.</p><div><a href="#jobs">Jobs</a><a href="#companies">Companies</a><a href="#how">How it works</a></div></div><div class="wrap copyright">© <span id="year"></span> CareerConnect. Built for learning and demonstration.</div></footer>
+<dialog id="applicationDialog"><div class="dialog-head"><div><div class="eyebrow">TAKE THE NEXT STEP</div><h2>Apply for this role</h2><p id="applicationRole"></p></div><button id="closeDialog" aria-label="Close">×</button></div>
+<form id="applicationForm"><input type="hidden" id="appliedJobId"><div class="form-grid">
+<label>Full name<input name="fullName" required minlength="2" placeholder="Your full name"></label><label>Email address<input name="email" type="email" required placeholder="you@example.com"></label>
+<label>Phone number<input name="phone" type="tel" pattern="[0-9 +()-]{10,15}" required placeholder="+91 98765 43210"></label><label>Current location<input name="location" required placeholder="City, State"></label>
+<label class="full">Resume link<input name="resume" type="url" required placeholder="https://drive.google.com/..."><small>Use a shareable link to your resume for this demo.</small></label>
+<label class="full">Why are you interested?<textarea name="message" rows="3" maxlength="500" placeholder="Briefly tell the employer why this role interests you."></textarea></label></div>
+<label class="consent"><input type="checkbox" required> I confirm that the information provided is accurate.</label><button class="primary submit" type="submit">Submit application →</button>
+<p class="note">Demo only: your application is not sent to an employer or stored on a server.</p><p id="formSuccess" class="success" role="status" hidden></p></form></dialog>
+<script src="js/data.js"></script><script src="js/app.js"></script>
+</body></html>
